@@ -3,10 +3,10 @@
   "active": false,
   "until": null,
   "updates": false,
-  "latest_version": "1.9.0",
-  "issued_at": "2026-12-07T13:39:53Z",
-  "expires_at": "2026-12-09T13:39:53Z",
+  "latest_version": "1.9.1",
+  "issued_at": "2026-12-07T17:58:10Z",
+  "expires_at": "2026-12-09T17:58:10Z",
   "ai": false,
   "reports": false,
-  "sig": "Cu7UhT83i4SyZSfIo3ZVP6TJdyFlZEWII5OxQfGJMszJxmP0kWJ/eXoYVHvzGqZ2ofcV0fNtzu3YiXEicHMcCw=="
+  "sig": "2pLD/rqSx/UTAGMwVFP2QehTigKZWPzz89Z/8QwZa+YOeJQL9h5G5VuszIR8zW9OS6PWnqwgnWjMWE9jhl0eDg=="
 }
