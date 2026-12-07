@@ -3,8 +3,8 @@
   "active": false,
   "until": null,
   "updates": false,
-  "latest_version": "",
-  "issued_at": "2026-12-06T23:46:58Z",
-  "expires_at": "2026-12-08T23:46:58Z",
-  "sig": "Lr9DzyVv5LpS3l746jy3qeLZYVpphvgBP/VrAbrUqfcLizdtcZh5F8Tiq3spaZ2FX7TDT2C7y30on2tPYFU+AQ=="
+  "latest_version": "1.8.0",
+  "issued_at": "2026-12-07T02:07:04Z",
+  "expires_at": "2026-12-09T02:07:04Z",
+  "sig": "3yYNheZ3tj7w1rr8zAtQLosS9WCGGUZCt4o3WPGJpcba7aSJm//CcHecF50OZ9lk/j8ZVHOngKhbf9/g+cKlCw=="
 }
