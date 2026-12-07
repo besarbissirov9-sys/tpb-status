@@ -1,0 +1,12 @@
+{
+  "kid": "715500d1f4536b5611bfde4ebb41010ff9641743f2ae6f2ed570ad69fcf340da",
+  "active": true,
+  "until": "2026-12-31",
+  "updates": true,
+  "latest_version": "1.9.0",
+  "issued_at": "2026-12-07T08:40:24Z",
+  "expires_at": "2026-12-09T08:40:24Z",
+  "ai": true,
+  "reports": true,
+  "sig": "ikX19PNYrXpyJii8ZyEnyTcE79Jk0yELg2skuzBqK9H/MVfbxl/s5xBVM0zAg5WFCXf0FuJbvyrS3PrD5kkYDA=="
+}
