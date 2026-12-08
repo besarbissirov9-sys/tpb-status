@@ -3,11 +3,11 @@
   "active": false,
   "until": null,
   "updates": false,
-  "latest_version": "1.10.2",
-  "issued_at": "2026-12-08T14:35:04Z",
-  "expires_at": "2026-12-10T14:35:04Z",
+  "latest_version": "1.10.3",
+  "issued_at": "2026-12-08T14:41:43Z",
+  "expires_at": "2026-12-10T14:41:43Z",
   "ai": false,
   "reports": false,
   "reservations": false,
-  "sig": "x73TWUxs+y9ZLAC0Lo8Y4UpJjFD6CuEfBbhUPuEq01JgBxXAO6h6Be81C3NqkHFLjlXUhxlYsSyIs3CwFZ00Cw=="
+  "sig": "2xdKLGoIfbS/YE6AbyaniQQworGF9xcQr4+HH9ReEaPr2i5v8VhEUXubmaw+Oj0ulp4X0Tt6km7gIrPL9gycCw=="
 }
