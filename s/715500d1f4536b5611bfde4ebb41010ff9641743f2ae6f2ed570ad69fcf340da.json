@@ -4,10 +4,10 @@
   "until": "2026-12-31",
   "updates": true,
   "latest_version": "1.10.2",
-  "issued_at": "2026-12-08T13:34:48Z",
-  "expires_at": "2026-12-10T13:34:48Z",
+  "issued_at": "2026-12-08T14:35:04Z",
+  "expires_at": "2026-12-10T14:35:04Z",
   "ai": true,
   "reports": true,
   "reservations": true,
-  "sig": "3hFW8L+eNOnLbqFv4TKHBYSDhpsAXQ04w6HbbyrB9mR1UJQFmERVAeHF8Sb4FjL1PNxTAM4Nzukv4e/5foU6Cg=="
+  "sig": "qirHRArCxEysG7UMSzW9FwLgs5kDn6/soztXpsc7ZP2orFIJXAxQFbDTgjeExMPygRDlT2AL3YwzHP0Mc5sgBg=="
 }
