@@ -3,11 +3,17 @@
   "active": false,
   "until": null,
   "updates": false,
-  "latest_version": "1.10.5",
-  "issued_at": "2026-12-09T06:19:14Z",
-  "expires_at": "2026-12-11T06:19:14Z",
+  "latest_version": "1.10.6",
+  "issued_at": "2026-12-09T09:33:22Z",
+  "expires_at": "2026-12-11T09:33:22Z",
   "ai": false,
   "reports": false,
   "reservations": false,
-  "sig": "FRL0zHrtWrVH+qQjVQjjHwa+zJ+PjOxB7HN5UhhTggo50WWpdGksbYikNj+2pNFx89AK8QbVpRYtvM+WKbsIDg=="
+  "download_url": "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.6-23/TPBot.zip",
+  "download_sha256": "d244df7371efe3ecf629eaf67e087d7475e68db286f924baed23027c80d4084d",
+  "download_mirrors": [
+    "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.6-23/TPBot.zip"
+  ],
+  "download_sig": "4g1z3snemQKJoYNmJtAuAznuW+FBHDoSK4XIO0e8Oz6p9TxyWvQK356DpTVIkSXj2DJNt9yCzqDHG48oWNGTCg==",
+  "sig": "MFr1bEBXrUjzd+7dVadAUKZJvvUlrO6kcmScwS2T2IxfpnV0gThU+zrty/kJagfUZF1w5RPnEDIvwM68JF5pBQ=="
 }
