@@ -4,8 +4,8 @@
   "until": "2026-12-31",
   "updates": true,
   "latest_version": "1.10.9",
-  "issued_at": "2026-12-09T15:32:34Z",
-  "expires_at": "2026-12-11T15:32:34Z",
+  "issued_at": "2026-12-09T16:54:02Z",
+  "expires_at": "2026-12-11T16:54:02Z",
   "ai": true,
   "reports": true,
   "reservations": true,
@@ -15,5 +15,5 @@
     "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.9-29/TPBot.zip"
   ],
   "download_sig": "RnEhmi1eRRDie0dXBxP7Dm0ikmodZMc1jjyjRvj59n2blcq5dIVIFuj9q7VSedJkF6lBJLjStwRjprkKdzP+Cw==",
-  "sig": "tcVRvEgKPYTtTXBcXNATRJRUVx8+GCPLm1EnovBZ9Xo7j6BI2XHmxcMW7RiqMS9FV3EFIlbgsmfka+4giMklCg=="
+  "sig": "q9FUMdwweEhcUdFD4cKpZOdUWBGue253W21ZpnE0NvvnhiNHiUj9YUDy40PWK+YDdvw+jRzEOJWPcD7dUPc5BA=="
 }
