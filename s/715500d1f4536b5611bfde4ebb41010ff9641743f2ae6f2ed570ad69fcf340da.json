@@ -3,17 +3,17 @@
   "active": true,
   "until": "2026-12-31",
   "updates": true,
-  "latest_version": "1.10.10",
-  "issued_at": "2026-12-17T09:58:21Z",
-  "expires_at": "2026-12-19T09:58:21Z",
+  "latest_version": "1.10.11",
+  "issued_at": "2026-12-17T14:16:21Z",
+  "expires_at": "2026-12-19T14:16:21Z",
   "ai": true,
   "reports": true,
   "reservations": true,
-  "download_url": "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.10-30/TPBot.zip",
-  "download_sha256": "165bc91be497e953b9b31bfba042ad37452e7f03cb97b5916d4269d47baec9f3",
+  "download_url": "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.11-32/TPBot.zip",
+  "download_sha256": "77eceb4312b782d577fb8334a8464597fd1a1a0d4075f2a17bdbc39b3a4f07bb",
   "download_mirrors": [
-    "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.10-30/TPBot.zip"
+    "https://github.com/besarbissirov9-sys/tpb-status/releases/download/client-v1.10.11-32/TPBot.zip"
   ],
-  "download_sig": "fMZECbr3gjM5OOez0nPumwYcZysXh5eXyfjmd1h8yOyeROjUMhphTTmu2gHqxzdaY5AExp634yWYBQPP0/u8AQ==",
-  "sig": "aDup/Eu5rR7cyfpAQuou+wtVK7yTtqncxbEeEu7egcixuOjRbAoHdbYPU649p4UqNOUorjVMy7xnAIpWR7/aAA=="
+  "download_sig": "23/oPw1uBbC18R+2hqSagcqYTKchZLHPUEg8NoBIw4nm35+8UxqwIPJuQ4YeU2Qzl0qsL82vN4FBHEZv+TjCCw==",
+  "sig": "TMN6g7mwQUI3ntuWSZcfRPgcD9yoyJ4MprVTEj8I+soCU2XOUGQZn0hXYY+oZfmmtaWqvVbVTTq1cRjDdj0kDw=="
 }
